@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+<defs>
+  <filter id="sombra" x="-50%" y="-50%" width="200%" height="210%">
+    <feDropShadow dx="3" dy="8" stdDeviation="6" flood-color="#202035" flood-opacity=".2"/>
+  </filter>
+  <linearGradient id="brillo" x2="0" y2="1">
+    <stop stop-color="white" stop-opacity=".24"/>
+    <stop offset=".4" stop-color="white" stop-opacity="0"/>
+    <stop offset="1" stop-color="#151020" stop-opacity=".14"/>
+  </linearGradient>
+</defs>
+<path fill="#e2f6ef" d="M-300 -200h900v600h-900z"/>
+<g filter="url(#sombra)">
+<g transform="translate(125 87) rotate(40) translate(-8 -86)">
+  <rect width="16" height="23" rx="5" fill="#f79787"/>
+  <path d="M0 17h16v136l-8 20-8-20Z" fill="#ffc22f"/>
+  <path d="M0 17h4v136H0Z" fill="#ffe182"/><path d="M12 17h4v136h-4Z" fill="#df851a"/>
+  <path d="M0 153q2-6 4-1 4-8 8 0 2-5 4 1l-8 20Z" fill="#f4cc9f"/>
+  <path d="M5 165h6l-3 8Z" fill="#2e3040"/>
+  <rect y="14" width="16" height="15" fill="#adb4be"/>
+  <path d="M0 17h16M0 26h16" stroke="#6d788f" stroke-width="2"/>
+  <path d="M4 14v15" stroke="white" opacity=".6" stroke-width="3"/>
+  <text transform="translate(6 97) rotate(-90)" font-family="Arial,sans-serif" font-size="5" font-weight="700" letter-spacing="1" fill="#653e23">TRAZO • HB</text>
+</g><g transform="translate(152 96) rotate(45) translate(-8 -86)">
+  <rect width="16" height="23" rx="5" fill="#f79787"/>
+  <path d="M0 17h16v136l-8 20-8-20Z" fill="#ffc22f"/>
+  <path d="M0 17h4v136H0Z" fill="#ffe182"/><path d="M12 17h4v136h-4Z" fill="#df851a"/>
+  <path d="M0 153q2-6 4-1 4-8 8 0 2-5 4 1l-8 20Z" fill="#f4cc9f"/>
+  <path d="M5 165h6l-3 8Z" fill="#2e3040"/>
+  <rect y="14" width="16" height="15" fill="#adb4be"/>
+  <path d="M0 17h16M0 26h16" stroke="#6d788f" stroke-width="2"/>
+  <path d="M4 14v15" stroke="white" opacity=".6" stroke-width="3"/>
+  <text transform="translate(6 97) rotate(-90)" font-family="Arial,sans-serif" font-size="5" font-weight="700" letter-spacing="1" fill="#653e23">TRAZO • HB</text>
+</g><g transform="translate(179 105) rotate(50) translate(-8 -86)">
+  <rect width="16" height="23" rx="5" fill="#f79787"/>
+  <path d="M0 17h16v136l-8 20-8-20Z" fill="#ffc22f"/>
+  <path d="M0 17h4v136H0Z" fill="#ffe182"/><path d="M12 17h4v136h-4Z" fill="#df851a"/>
+  <path d="M0 153q2-6 4-1 4-8 8 0 2-5 4 1l-8 20Z" fill="#f4cc9f"/>
+  <path d="M5 165h6l-3 8Z" fill="#2e3040"/>
+  <rect y="14" width="16" height="15" fill="#adb4be"/>
+  <path d="M0 17h16M0 26h16" stroke="#6d788f" stroke-width="2"/>
+  <path d="M4 14v15" stroke="white" opacity=".6" stroke-width="3"/>
+  <text transform="translate(6 97) rotate(-90)" font-family="Arial,sans-serif" font-size="5" font-weight="700" letter-spacing="1" fill="#653e23">TRAZO • HB</text>
+</g>
+</g>
+</svg>

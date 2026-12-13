@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "nombre": "Cuaderno rayado A5",
+        "precio": 4800,
+        "categoria": "Cuadernos",
+        "imagen": "assets/rayado.svg"
+    },
+    {
+        "id": 2,
+        "nombre": "Resaltadores pastel x4",
+        "precio": 6200,
+        "categoria": "Escritura",
+        "imagen": "assets/resaltadores.svg"
+    },
+    {
+        "id": 3,
+        "nombre": "Notas adhesivas",
+        "precio": 2300,
+        "categoria": "Accesorios",
+        "imagen": "assets/notas.svg"
+    },
+    {
+        "id": 4,
+        "nombre": "Lápices negros HB x3",
+        "precio": 1500,
+        "categoria": "Escritura",
+        "imagen": "assets/lapices.svg"
+    },
+    {
+        "id": 5,
+        "nombre": "Cuaderno punteado A5",
+        "precio": 5200,
+        "categoria": "Cuadernos",
+        "imagen": "assets/punteado.svg"
+    },
+    {
+        "id": 6,
+        "nombre": "Lapiceras gel x2",
+        "precio": 3200,
+        "categoria": "Escritura",
+        "imagen": "assets/lapiceras.svg"
+    },
+    {
+        "id": 7,
+        "nombre": "Broches metálicos x3",
+        "precio": 2100,
+        "categoria": "Accesorios",
+        "imagen": "assets/broches.svg"
+    },
+    {
+        "id": 8,
+        "nombre": "Cintas decorativas x3",
+        "precio": 3900,
+        "categoria": "Accesorios",
+        "imagen": "assets/cintas.svg"
+    }
+]

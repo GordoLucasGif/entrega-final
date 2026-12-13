@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 210">
+  <defs>
+    <g id="aro" stroke="#1b244a" stroke-width="3.4" stroke-linecap="round">
+      <circle cx="12" r="3.5" fill="#18214a"/>
+      <path d="M12 0Q-10 -6 -9 4" fill="none"/>
+    </g>
+    <path id="estrella" d="M0 -18Q2 -2 16 0Q2 2 0 18Q-2 2 -16 0Q-2 -2 0 -18Z"/>
+  </defs>
+  <path d="M4 171c66 6 102-62 67-68-30-5-11 72 58 26" stroke="#3d58df" stroke-width="2.2" stroke-dasharray="6 7" stroke-linecap="round" fill="none"/>
+  <g transform="translate(108 93) rotate(-10)" stroke="#2846c8" stroke-width="2" stroke-linejoin="round">
+    <path d="M0 0L91 -40 49 31 33 12 18 23 19 11Z" fill="white"/>
+    <path d="M19 11L91 -40 33 12 18 23Z" fill="#a0bbff"/>
+  </g>
+  <g transform="translate(237 -2) rotate(13)">
+    <rect x="5" y="7" width="159" height="216" rx="12" fill="#25359b"/>
+    <rect x="2" y="4" width="159" height="214" rx="10" fill="#fffdf8"/>
+    <rect width="158" height="214" rx="10" fill="#4262f4"/>
+    <path d="M24 0v214" stroke="#2c49d5" stroke-width="2"/>
+    <path d="M136 0v214" stroke="#2137a4" stroke-width="8"/>
+    <use href="#aro" y="16"/><use href="#aro" y="34"/><use href="#aro" y="52"/><use href="#aro" y="70"/><use href="#aro" y="88"/><use href="#aro" y="106"/><use href="#aro" y="124"/><use href="#aro" y="142"/><use href="#aro" y="160"/><use href="#aro" y="178"/><use href="#aro" y="196"/>
+    <g transform="translate(80 82) rotate(-26)">
+      <circle r="34" fill="#ffda54" stroke="white" stroke-width="4"/>
+      <g stroke="#1c2547" fill="none" stroke-linecap="round" stroke-width="4"><path d="M-10 -10v6m20 -6v6M-16 6Q0 28 16 6"/></g>
+    </g>
+    <use href="#estrella" x="111" y="32" fill="#fff"/>
+    <use href="#estrella" transform="translate(49 132) scale(.67)" fill="#fff"/>
+  </g>
+  <g transform="translate(433 24) rotate(32)">
+    <rect x="-13" width="26" height="29" rx="6" fill="#ff887b"/>
+    <path d="M-13 32h26v144L0 203l-13-27Z" fill="#ffcf37"/>
+    <path d="M-13 32h8v146h-8Z" fill="#ffe991"/>
+    <path d="M6 32h7v146H6Z" fill="#ff9b31"/>
+    <path d="M-13 176l5-5 4 4 5-5 6 5 6-4v6L0 205Z" fill="#ffd6ad"/>
+    <path d="M-5 194h10l-5 11Z" fill="#202948"/>
+    <path d="M-14 20h28v18h-28Z" fill="#232e55"/><path d="M-14 26h28m0 6h-28" stroke="#7790bd" stroke-width="2"/>
+  </g>
+  <g transform="translate(439 142) rotate(-24)">
+    <rect width="67" height="41" y="5" rx="7" fill="#ea626c"/><rect width="67" height="37" rx="7" fill="#ff948d"/>
+    <path d="M28 0h23v37H28Z" fill="#fff"/><path d="M28 37h23v9H28Z" fill="#cedaff"/>
+  </g>
+  <use href="#estrella" x="51" y="55" fill="#ffab26"/>
+  <use href="#estrella" x="468" y="96" fill="#3d58df"/>
+  <path d="M150 159l13 12-14 10 14 13-13 10M475 34l10-14m1 24 18-6" fill="none" stroke="#ff796f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

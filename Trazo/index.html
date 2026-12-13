@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trazo | Papelería</title>
+    <link rel="icon" href="assets/logo.svg">
+    <link rel="stylesheet" href="assets/toastify/toastify.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="assets/toastify/toastify.min.js" defer></script>
+    <script src="js/catalogo.js" defer></script>
+    <script src="js/carrito.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="contenedor barra">
+            <div class="marca"><img src="assets/logo.svg" alt="" width="40">Trazo</div>
+            <button id="abrir-carrito" disabled>
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 3h2l3 12h11l2-9H6"/>
+                    <circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/>
+                </svg>
+                Mi carrito <span id="contador">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <section class="portada">
+            <div>
+                <h1>Papelería <span>creativa</span></h1>
+                <p>Todo para escribir, dibujar y organizarte.</p>
+            </div>
+            <img src="assets/portada.svg" alt="">
+        </section>
+
+        <section>
+            <div class="barra catalogo">
+                <h2>Productos</h2>
+                <div id="filtros" role="group" aria-label="Filtrar por categoría">
+                    <button aria-pressed="true">Todos</button>
+                    <button aria-pressed="false">Cuadernos</button>
+                    <button aria-pressed="false">Escritura</button>
+                    <button aria-pressed="false">Accesorios</button>
+                </div>
+            </div>
+            <p id="estado" role="status">Cargando productos…</p>
+            <button id="reintentar" hidden>Reintentar</button>
+            <div id="productos"></div>
+        </section>
+    </main>
+
+    <dialog id="carrito" aria-labelledby="titulo-carrito">
+        <div class="barra">
+            <h2 id="titulo-carrito">Mi carrito</h2>
+            <button id="cerrar" aria-label="Cerrar carrito">×</button>
+        </div>
+        <div id="lista"></div>
+        <div id="resumen">
+            <div class="barra total">
+                <span>Total</span>
+                <strong id="total"></strong>
+            </div>
+            <button id="comprar" class="principal">Confirmar compra</button>
+            <button id="vaciar">Vaciar carrito</button>
+        </div>
+    </dialog>
+
+    <dialog id="comprobante" aria-labelledby="titulo-compra">
+        <img src="assets/logo.svg" alt="" width="50">
+        <h2 id="titulo-compra">¡Compra confirmada!</h2>
+        <p id="mensaje-compra"></p>
+        <button id="volver" class="principal">Volver al catálogo</button>
+    </dialog>
+</body>
+</html>
